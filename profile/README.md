@@ -1,6 +1,6 @@
 # Avesh Technologies
 
-**Indian maker workshop & R&D electronics lab in Mohali / Chandigarh** crafting optical 3D shadow projection lamps, custom 3D printed enclosures & gifts, and **173+ bench-tested ESP32, Arduino, ESP8266, and Raspberry Pi IoT hardware kits**.
+**Indian maker workshop & R&D electronics lab in Mohali / Chandigarh** crafting optical 3D shadow projection lamps, custom 3D printed enclosures & gifts, and **172 bench-tested ESP32, Arduino, ESP8266, and Raspberry Pi IoT hardware kits**.
 
 [![Official Store](https://img.shields.io/badge/Store-aveshtech.in-0b0f1a?style=for-the-badge)](https://aveshtech.in)
 [![YouTube](https://img.shields.io/badge/YouTube-@AveshTechnologies-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AveshTechnologies)
@@ -15,7 +15,7 @@ Every repository includes tested Arduino C++ / Python starter firmware, GPIO pin
 
 ### Master Directory & 3D Optics
 - **[awesome-esp32-arduino-iot-projects-india](https://github.com/AveshTechnologies/awesome-esp32-arduino-iot-projects-india)** — Curated B.Tech & maker IoT project index across ESP32, Arduino, ESP8266 & Raspberry Pi
-- **[3d-shadow-lamp-optics-and-stl-guide](https://github.com/AveshTechnologies/3d-shadow-lamp-optics-and-stl-guide)** — Optical wall-projection penumbra calculator & 0.12mm CoreXY PLA+ slicer profiles
+- **[3d-shadow-lamp-optics-and-stl-guide](https://github.com/AveshTechnologies/3d-shadow-lamp-optics-and-stl-guide)** — Optical wall-projection penumbra calculator & 0.12mm Bambu Lab A1 Precision FDM PLA+ slicer profiles
 
 ### Smart Home, Security & Companion Robots
 - **[esp32-4ch-smart-home-relay](https://github.com/AveshTechnologies/esp32-4ch-smart-home-relay)** — 4-channel AC smart home switchboard with NVS state recovery & manual switch fallback
@@ -48,9 +48,9 @@ Every repository includes tested Arduino C++ / Python starter firmware, GPIO pin
 
 | Hub | Description | Link |
 | :--- | :--- | :--- |
-| **173+ IoT & AIoT Projects** | ESP32, Arduino, ESP8266 & Raspberry Pi kits (DIY or Assembled & Bench-Tested) | [aveshtech.in/projects](https://aveshtech.in/projects/) |
+| **172 IoT & AIoT Projects** | ESP32, Arduino, ESP8266 & Raspberry Pi kits (DIY or Assembled & Bench-Tested) | [aveshtech.in/projects](https://aveshtech.in/projects/) |
 | **3D Shadow Projection Lamps** | 0.12mm PLA+ warm 3000K optical wall-projection lamps (5V USB) | [aveshtech.in/category/shadow-lamps](https://aveshtech.in/category/shadow-lamps/) |
 | **Custom 3D Printing Quote** | Instant `.STL` / `.OBJ` pricing for PLA+, PETG, ABS/ASA, TPU & 8K Resin | [aveshtech.in/custom-3d-printing](https://aveshtech.in/custom-3d-printing) |
 | **Engineering Buying Guides** | Platform comparisons, BOM guides & Indian B.Tech project handbooks | [aveshtech.in/guides](https://aveshtech.in/guides/) |
 
-*Mohali / Chandigarh, India • Free Pan-India Shipping ≥ ₹499 • Partial COD Available • Support: support@aveshtech.in*
+*Mohali / Chandigarh, India • Free Pan-India Shipping ≥ ₹999 (₹99 flat under ₹999) • ₹249 Partial COD on ₹999+ Hardware • Support: support@aveshtech.in*
