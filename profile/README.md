@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aveshtech--in-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/aveshtech-in/)
 [![Instagram](https://img.shields.io/badge/Instagram-@aveshtech.in__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aveshtech.in_/)
 
-**3D Printing Profiles:** [MakerWorld](https://makerworld.com/en/@aveshtech) · [Printables](https://www.printables.com/@aveshtech_5948488) · [Thingiverse](https://www.thingiverse.com/aveshtech/designs) · [Cults3D](https://cults3d.com/en/users/aveshtech) · [Product Hunt](https://www.producthunt.com/@aveshtech)
+**3D Printing Profiles:** [MakerWorld](https://makerworld.com/en/@aveshtech) · [Printables](https://www.printables.com/@aveshtech_5948488) · [Thingiverse](https://www.thingiverse.com/aveshtech/designs) · [Cults3D](https://cults3d.com/en/users/aveshtech) · [Product Hunt](https://www.producthunt.com/@aveshtech) · [Peerlist](https://peerlist.io/aveshtech)
 
 ---
 
