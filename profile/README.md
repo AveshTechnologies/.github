@@ -23,11 +23,12 @@
 
 ---
 
-## Open-Source Engineering Repositories (20 Projects & Guides)
+## Open-Source Engineering Repositories (21 Projects & Guides)
 
 Every repository includes starter Arduino C++ / Python firmware, GPIO pinout tables, verified Bills of Materials (BOMs), and direct links to full hardware documentation on [aveshtech.in](https://aveshtech.in/projects/).
 
 ### Smart Home, Security & Companion Robots
+- **[arduino-5-finger-bionic-hand-robotics-kit](https://github.com/AveshTechnologies/arduino-5-finger-bionic-hand-robotics-kit)** — 3D-printed 5-finger tendon-driven bionic robotic hand (Arduino Uno R3, Sensor Shield V5, 5x MG90S metal-gear servos, Dyneema tendons & isolated 5V 3A PSU) ([Product page](https://aveshtech.in/products/arduino-bionic-hand-robotics-kit/) · [Assembly clip](https://aveshtech.in/videos/reel-customer-robotic-hand/))
 - **[esp32-4ch-smart-home-relay](https://github.com/AveshTechnologies/esp32-4ch-smart-home-relay)** — 4-channel AC smart home switchboard with NVS state recovery & manual switch fallback
 - **[esp32-mini-ai-desktop-companion-robot](https://github.com/AveshTechnologies/esp32-mini-ai-desktop-companion-robot)** — Expressive 1.3" OLED eyes, TTP223 touch petting & piezo chirps ([Hackster build log](https://www.hackster.io/aveshtech/esp32-mini-ai-desktop-companion-robot-oled-eyes-petting-1b5c43) · [Demo video](https://aveshtech.in/videos/luffy-prototype-demo/))
 - **[esp32-rfid-keypad-smart-door-lock](https://github.com/AveshTechnologies/esp32-rfid-keypad-smart-door-lock)** — MFRC522 RFID + 4x4 matrix keypad + solenoid latch smart door access controller
